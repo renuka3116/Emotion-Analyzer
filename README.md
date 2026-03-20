@@ -36,3 +36,10 @@ An AI-powered web application that detects human emotions from text and provides
 ---
 
 ## 📁 Project Structure
+emotion_app/
+│── app.py
+│── model.pkl
+│── tfidf.pkl
+│── requirements.txt
+│── templates/
+│ └── index.html
